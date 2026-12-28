@@ -22,13 +22,27 @@
   },
   {
     "id": 4,
+    "nom": "Grande couette - Dodo",
+    "prix": 300,
+    "collecte": 0,
+    "image": "Couette.jpg"
+  },
+    {
+    "id": 5,
+    "nom": "Parure de lit",
+    "prix": 150,
+    "collecte": 0,
+    "image": "Parure.jpg"
+  },
+    {
+    "id": 6,
     "nom": "Coffret de couverts",
     "prix": 800,
     "collecte": 0,
     "image": "couverts.png"
-  },
+   },
     {
-    "id": 5,
+    "id": 7,
     "nom": "Entre Velay et Vivarais - MAISONS MARCON",
     "prix": 660,
     "collecte": 0,
