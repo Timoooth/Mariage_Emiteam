@@ -36,13 +36,20 @@
   },
     {
     "id": 6,
+    "nom": "Grand tapis",
+    "prix": 200,
+    "collecte": 0,
+    "image": "tapis.jpg"
+  },  
+    {
+    "id": 7,
     "nom": "Coffret de couverts",
     "prix": 800,
     "collecte": 0,
     "image": "couverts.png"
    },
     {
-    "id": 7,
+    "id": 8,
     "nom": "Entre Velay et Vivarais - MAISONS MARCON",
     "prix": 660,
     "collecte": 0,
