@@ -63,9 +63,17 @@ function afficherCadeaux() {
     let html = "";
     for(let i = 0; i < cadeaux.length; i++) {
         const cadeau = cadeaux[i];
-        let progression =
-            (cadeau.collecte / cadeau.prix) * 100;
-        const complet = cadeau.collecte >= cadeau.prix;    
+
+        // Identifier la cagnotte libre
+        const estCagnotte = cadeau.type === "cagnotte";
+
+        // Calculer la progression uniquement pour les cadeaux classiques
+        let progression = estCagnotte
+            ? 0
+            : (cadeau.collecte / cadeau.prix) * 100;
+
+        // Vérifier si le cadeau est entièrement financé
+        const complet = !estCagnotte && cadeau.collecte >= cadeau.prix;   
         if(cadeau.nom == "") {
             continue;
         }
@@ -82,23 +90,26 @@ function afficherCadeaux() {
                 </div>
                 
                 <div class="cadeau-infos">
-                    <p>
-                        Prix total : ${cadeau.prix} €
-                        -
-                        Montant atteint : ${cadeau.collecte} €
-                    </p>
-
-                    <div class="barre">
-                        <div class="remplissage"
-                            style="width:${Math.min(progression,100)}%">
-                        </div>
-                    </div>
-                    
-                    <div class="cadeau_participation">
+                    ${!estCagnotte ? `
                         <p>
-                            Reste ${cadeau.prix - cadeau.collecte} €
+                            Prix total : ${cadeau.prix} €
+                            -
+                            Montant atteint : ${cadeau.collecte} €
                         </p>
-                    </div>
+
+                        <div class="barre">
+                            <div class="remplissage"
+                                style="width:${Math.min(progression,100)}%">
+                            </div>
+                        </div>
+
+                        <div class="cadeau_participation">
+                            <p>
+                                Reste ${cadeau.prix - cadeau.collecte} €
+                            </p>
+                        </div>
+                    ` : `
+                    `}
                     
                     <div class="ligne-participation">
                         <input

@@ -54,5 +54,13 @@
     "prix": 660,
     "collecte": 0,
     "image": "marcon.jpg"
+  },
+    {
+    "id": 20,
+    "nom": "Cagnotte libre pour nos prochains projets, voyages...",
+    "prix": null,
+    "collecte":0,
+    "image": "voyage.jpg",
+    "type":"cagnotte"
   }
 ]
